@@ -6,3 +6,6 @@ Welcome to the assessment wiki!
 
 ## 診断結果
 [こちら](Results)
+
+## 学習中
+[こちら](Study)
